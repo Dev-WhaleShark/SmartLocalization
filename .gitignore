@@ -41,6 +41,9 @@
 ExportedObj/
 .consulo/
 *.csproj
+!/Tests~/ScannerChecks/*.csproj
+/Tests~/ScannerChecks/bin/
+/Tests~/ScannerChecks/obj/
 *.unityproj
 *.sln
 *.suo

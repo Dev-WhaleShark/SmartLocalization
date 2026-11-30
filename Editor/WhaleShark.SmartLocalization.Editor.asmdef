@@ -1,0 +1,5 @@
+{
+  "name": "WhaleShark.SmartLocalization.Editor",
+  "rootNamespace": "WhaleShark.SmartLocalization.Editor",
+  "includePlatforms": ["Editor"]
+}

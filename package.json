@@ -1,0 +1,16 @@
+{
+  "name": "com.dev-whaleshark.smart-localization",
+  "version": "0.1.0-preview.1",
+  "displayName": "Smart Localization",
+  "description": "Audit literal text, labels, and tooltips in UI Toolkit UXML before translating a Unity project.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": ["localization", "uxml", "ui-toolkit"],
+  "samples": [
+    {
+      "displayName": "UXML Audit Example",
+      "description": "A menu with three literal strings and one data-bound caption.",
+      "path": "Samples~/AuditExample"
+    }
+  ]
+}

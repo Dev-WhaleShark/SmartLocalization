@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Editor/UxmlTextScanner.cs" Link="UxmlTextScanner.cs" />
+    <None Include="../../Samples~/AuditExample/Menu.uxml" Link="Menu.uxml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
