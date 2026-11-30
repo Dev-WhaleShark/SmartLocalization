@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="expedition-menu">
+        <ui:Label text="원정 준비" />
+        <ui:Button name="start"
+                   text="출항"
+                   tooltip="탐사를 시작합니다" />
+        <ui:Label name="captain" text="Captain">
+            <Bindings>
+                <ui:DataBinding property="text" data-source-path="CaptainName" binding-mode="ToTarget" />
+            </Bindings>
+        </ui:Label>
+    </ui:VisualElement>
+</ui:UXML>
